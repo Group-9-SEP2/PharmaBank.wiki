@@ -1,0 +1,1 @@
+Hello, documentation for the project can be found in the "Documentation" folder. The project report focuses on what we were able to deliver and process report focuses on how our team worked and methodologies.
